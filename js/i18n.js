@@ -3,7 +3,7 @@ const translations = {
     en: {
         "about.exp.wakeup": "Mindfulness evenings for the Wake Up community",
         "about.exp.shiva": "Fresh as a Flower, a mindfulness workshop for adults",
-        "about.exp.ais": "After-school mindfulness courses for children",
+        "about.exp.ais": "Mindfulness workshops for children",
         "about.exp.platformc": "Mindfulness workshops and eight-week courses for children",
         "about.exp.oba": "Free mindfulness workshops for children and parents",
         "about.exp.randwijck": "Eight-week mindfulness courses for children",
@@ -492,7 +492,7 @@ const translations = {
     nl: {
         "about.exp.wakeup": "Mindfulnessavonden voor de Wake Up-gemeenschap",
         "about.exp.shiva": "Fresh as a Flower, een mindfulnessworkshop voor volwassenen",
-        "about.exp.ais": "Naschoolse mindfulnesscursussen voor kinderen",
+        "about.exp.ais": "Mindfulnessworkshops voor kinderen",
         "about.exp.platformc": "Mindfulnessworkshops en cursussen van acht lessen voor kinderen",
         "about.exp.oba": "Gratis mindfulnessworkshops voor kinderen en ouders",
         "about.exp.randwijck": "Mindfulnesscursussen van acht lessen voor kinderen",
