@@ -438,6 +438,17 @@
             text-align: center;
         }
 
+        .affiliation h4 a {
+            color: inherit;
+            text-decoration: none;
+            border-bottom: 1px solid var(--warm-tan);
+        }
+
+        .affiliation h4 a:hover,
+        .affiliation h4 a:focus-visible {
+            color: var(--olive-green);
+        }
+
         .affiliation h4 {
             font-family: var(--font-serif);
             font-size: 1.2rem;
@@ -547,6 +558,9 @@
                 padding: 3rem 1.5rem;
             }
         }
+    
+        #email { scroll-margin-top: 110px; }
+        #email:target { background-color: var(--light-beige); border-radius: 8px; transition: background-color 0.6s ease; }
     </style>
 </head>
 <body>
@@ -595,7 +609,7 @@
                         </p>
 
                         <div class="contact-methods">
-                            <div class="contact-method">
+                            <div class="contact-method" id="email">
                                 <div class="contact-icon">
                                     <svg viewBox="0 0 24 24" aria-hidden="true">
                                         <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
@@ -617,7 +631,7 @@
                                 </div>
                                 <div class="contact-details">
                                     <h3 data-i18n="contact.location">Location</h3>
-                                    <p data-i18n="contact.location.text">Amstelveen<br>The Netherlands</p>
+                                    <p data-i18n="contact.location.text">Amstelveen &amp; Amsterdam<br>The Netherlands</p>
                                 </div>
                             </div>
 
@@ -645,7 +659,7 @@
                                 </div>
                                 <div class="contact-details">
                                     <h3 data-i18n="contact.yoga">Yoga Classes</h3>
-                                    <p><span data-i18n="contact.yoga.text">Available through</span> <a href="https://www.shivayogacenter.nl/en/our-studio/" target="_blank" rel="noopener">Shiva Yoga Center</a></p>
+                                    <p><a href="https://www.shivayogacenter.nl/en/our-studio/" target="_blank" rel="noopener">Shiva Yoga Center</a> &middot; <a href="https://zestyourlife.nl/" target="_blank" rel="noopener">Zest Your Life</a><br><span data-i18n="contact.yoga.text">Private classes for adults on request</span></p>
                                 </div>
                             </div>
                         </div>
@@ -671,10 +685,9 @@
                         </div>
                         <h3 data-i18n="contact.services.yoga.title">Yoga Classes</h3>
                         <p data-i18n="contact.services.yoga.desc">
-                            Join me for Hatha or Vinyasa yoga sessions that connect breath,
-                            body, and mind. Available through Shiva Yoga Center in the Amstelveen area.
+                            Join me for Hatha or Vinyasa yoga that connects breath, body and mind, at Shiva Yoga Center and Zest Your Life, or in a private class for adults.
                         </p>
-                        <a href="https://www.shivayogacenter.nl/en/our-studio/" target="_blank" rel="noopener" class="btn-secondary" data-i18n="contact.services.yoga.btn">Learn More</a>
+                        <a href="#email" class="btn-secondary" data-i18n="contact.services.yoga.btn">Ask About Private Classes</a>
                     </article>
 
                     <article class="service-card">
@@ -688,8 +701,7 @@
                         </div>
                         <h3 data-i18n="contact.services.mindfulness.title">Children's Mindfulness</h3>
                         <p data-i18n="contact.services.mindfulness.desc">
-                            Mindfulness programs designed for children and teenagers ages 5-14,
-                            teaching present-moment awareness through playful, age-appropriate activities.
+                            Eight-week courses for children aged 6 to 12, a weekly mindful yoga class for ages 8 to 12, and a course for teenagers. Small groups, playful practice, taught in English. The next groups start in January 2027.
                         </p>
                         <a href="mindfulness-programs.html" class="btn-secondary" data-i18n="contact.services.mindfulness.btn">View Programs</a>
                     </article>
@@ -703,12 +715,11 @@
                                 <line x1="8" y1="23" x2="16" y2="23"/>
                             </svg>
                         </div>
-                        <h3 data-i18n="contact.services.speaking.title">Speaking & Workshops</h3>
+                        <h3 data-i18n="contact.services.speaking.title">Schools &amp; Workshops</h3>
                         <p data-i18n="contact.services.speaking.desc">
-                            Available for speaking engagements, corporate wellness workshops,
-                            and educational presentations on mindfulness and well-being.
+                            After-school mindfulness courses for schools, workshops for children and parents in libraries and community spaces, corporate wellness workshops, and talks on mindfulness and well-being.
                         </p>
-                        <a href="mailto:hello@surbhikakar.com?subject=Speaking%20Engagement%20Inquiry" class="btn-secondary" data-i18n="contact.services.speaking.btn">Inquire</a>
+                        <a href="#email" class="btn-secondary" data-i18n="contact.services.speaking.btn">Inquire</a>
                     </article>
                 </div>
             </div>
@@ -718,22 +729,37 @@
         <section class="affiliations-section">
             <div class="container">
                 <div class="section-header">
-                    <h2 data-i18n="contact.affiliations.title">Affiliations</h2>
-                    <p data-i18n="contact.affiliations.subtitle">Organizations I'm proud to be associated with</p>
+                    <h2 data-i18n="contact.affiliations.title">Where You'll Find Me</h2>
+                    <p data-i18n="contact.affiliations.subtitle">Organisations I teach with and am part of</p>
                 </div>
                 <div class="affiliations-grid">
                     <div class="affiliation">
-                        <h4 data-i18n="contact.affiliations.yogaminds">Shiva Yoga Center</h4>
+                        <h4><a href="https://www.shivayogacenter.nl/en/our-studio/" target="_blank" rel="noopener">Shiva Yoga Center</a></h4>
                         <p data-i18n="contact.affiliations.yogaminds.desc">Yoga Classes</p>
-                        <p><a href="https://www.shivayogacenter.nl/en/our-studio/" target="_blank" rel="noopener">shivayogacenter.nl</a></p>
                     </div>
                     <div class="affiliation">
-                        <h4 data-i18n="contact.affiliations.academy">Academy for Mindful Teaching</h4>
+                        <h4><a href="https://academyformindfulteaching.com/" target="_blank" rel="noopener">Academy for Mindful Teaching</a></h4>
                         <p data-i18n="contact.affiliations.academy.desc">Mindfulness Trainer for Children</p>
                     </div>
                     <div class="affiliation">
-                        <h4 data-i18n="contact.affiliations.wakeup">Wake Up Amsterdam</h4>
+                        <h4><a href="https://hipsy.nl/wakeupnederland" target="_blank" rel="noopener">Wake Up Amsterdam</a></h4>
                         <p data-i18n="contact.affiliations.wakeup.desc">Mindfulness Community</p>
+                    </div>
+                    <div class="affiliation">
+                        <h4><a href="https://www.villarandwijck.nl/" target="_blank" rel="noopener">Villa Randwijck</a></h4>
+                        <p data-i18n="contact.affiliations.randwijck.desc">Children's Courses</p>
+                    </div>
+                    <div class="affiliation">
+                        <h4><a href="https://www.amstelland-international-school.nl/" target="_blank" rel="noopener">Amstelland International School</a></h4>
+                        <p data-i18n="contact.affiliations.ais.desc">After-School Course</p>
+                    </div>
+                    <div class="affiliation">
+                        <h4><a href="https://www.oba.nl/" target="_blank" rel="noopener">OBA Buitenveldert</a></h4>
+                        <p data-i18n="contact.affiliations.oba.desc">Workshops for Children &amp; Parents</p>
+                    </div>
+                    <div class="affiliation">
+                        <h4><a href="https://zestyourlife.nl/" target="_blank" rel="noopener">Zest Your Life</a></h4>
+                        <p data-i18n="contact.affiliations.zest.desc">Yoga Classes</p>
                     </div>
                 </div>
             </div>
@@ -759,6 +785,7 @@
                     <li><a href="mailto:hello@surbhikakar.com">hello@surbhikakar.com</a></li>
                     <li><a href="https://www.linkedin.com/in/surbhi-kakar-6141b917/" target="_blank" rel="noopener">LinkedIn</a></li>
                     <li><a href="https://www.shivayogacenter.nl/en/our-studio/" target="_blank" rel="noopener">Shiva Yoga Center</a></li>
+                    <li><a href="https://zestyourlife.nl/" target="_blank" rel="noopener">Zest Your Life</a></li>
                 </ul>
             </div>
             <div class="footer-section">

@@ -346,6 +346,63 @@
         }
 
         /* Credentials Section */
+        .exp-section {
+            scroll-margin-top: 90px;
+        }
+
+        .exp-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1.25rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .exp-card {
+            background-color: var(--warm-off-white);
+            border-radius: 8px;
+            padding: 1.4rem 1.3rem;
+        }
+
+        .exp-card h3 {
+            font-family: var(--font-serif);
+            font-size: 1.3rem;
+            margin: 0;
+        }
+
+        .exp-card h3 a {
+            color: var(--dark-brown);
+            text-decoration: none;
+            border-bottom: 1px solid var(--warm-tan);
+        }
+
+        .exp-card h3 a:hover,
+        .exp-card h3 a:focus-visible {
+            color: var(--olive-green);
+        }
+
+        .exp-place {
+            font-size: 0.75rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--muted-brown);
+            margin: 0.2rem 0 0.6rem;
+        }
+
+        .exp-card p:last-child {
+            color: var(--dark-brown);
+            font-size: 0.92rem;
+            margin: 0;
+        }
+
+        @media (max-width: 900px) {
+            .exp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+
+        @media (max-width: 560px) {
+            .exp-grid { grid-template-columns: minmax(0, 1fr); }
+        }
+
         .credentials-section {
             background-color: var(--warm-off-white);
         }
@@ -687,11 +744,7 @@
                             while my mind churned with worries and to-do lists. That discovery changed everything.
                         </p>
                         <p data-i18n="about.yoga.p3">
-                            In 2024, I completed my Yoga Teacher Training at Yoga Minds in the Netherlands,
-                            deepening both my practice and my commitment to sharing this ancient wisdom.
-                            Today, I teach Hatha and Vinyasa yoga, guiding students to discover their own
-                            connection between breath, body, and awareness, the same revelation that
-                            transformed my life.
+                            In 2024, I completed my Yoga Teacher Training at Yoga Minds in the Netherlands, deepening both my practice and my commitment to sharing this ancient wisdom. Today, I teach Hatha and Vinyasa yoga at Shiva Yoga Center and Zest Your Life in Amstelveen, and in private classes, guiding students to discover their own connection between breath, body, and awareness, the same revelation that transformed my life.
                         </p>
                     </div>
                     <div class="journey-aside">
@@ -764,14 +817,50 @@
                         observing the world around us.
                     </p>
                     <p data-i18n="about.credentials.p2">
-                        Today, these seemingly disparate paths converge in my work as a yoga teacher and
-                        mindfulness trainer for children and teenagers. I'm trained with the Academy for
-                        Mindful Teaching, based on the internationally recognized Eline Snel Method (The Frog),
-                        which is already implemented in several schools in the Netherlands and abroad. Having
-                        completed a supervised pilot program for children aged 5 to 12 under the guidance of
-                        the Academy for Mindful Teaching, I now offer Mindfulness Matters programs for ages
-                        5-8 and 8-11, along with a new introductory program for teenagers aged 12-14.
+                        Today, these seemingly disparate paths converge in my work as a yoga teacher and mindfulness trainer for children and teenagers. I'm trained with the Academy for Mindful Teaching, based on the internationally recognized Eline Snel Method (The Frog), which is already implemented in several schools in the Netherlands and abroad. Having completed a supervised pilot program for children aged 5 to 12 under the guidance of the Academy for Mindful Teaching, I now offer Mindfulness Matters courses for ages 6–8 and 8–12, a weekly mindful yoga class for ages 8–12, and an introductory course for teenagers aged 12–18.
                     </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Workshops and courses so far -->
+        <section class="exp-section" id="experience">
+            <div class="container">
+                <div class="section-header">
+                    <h2 data-i18n="about.exp.title">Workshops &amp; Courses So Far</h2>
+                    <p data-i18n="about.exp.subtitle">For children, parents and adults, in Amstelveen and Amsterdam</p>
+                </div>
+                <div class="exp-grid">
+                    <article class="exp-card">
+                        <h3><a href="https://www.villarandwijck.nl/" target="_blank" rel="noopener">Villa Randwijck</a></h3>
+                        <p class="exp-place">Amstelveen</p>
+                        <p data-i18n="about.exp.randwijck">Eight-week mindfulness courses for children</p>
+                    </article>
+                    <article class="exp-card">
+                        <h3><a href="https://www.oba.nl/" target="_blank" rel="noopener">OBA Buitenveldert</a></h3>
+                        <p class="exp-place">Amsterdam</p>
+                        <p data-i18n="about.exp.oba">Free mindfulness workshops for children and parents</p>
+                    </article>
+                    <article class="exp-card">
+                        <h3><a href="https://platform-c.nu/en" target="_blank" rel="noopener">Platform C</a></h3>
+                        <p class="exp-place">Amstelveen</p>
+                        <p data-i18n="about.exp.platformc">Mindfulness workshops and eight-week courses for children</p>
+                    </article>
+                    <article class="exp-card">
+                        <h3><a href="https://www.amstelland-international-school.nl/" target="_blank" rel="noopener">Amstelland International School</a></h3>
+                        <p class="exp-place">Amstelveen</p>
+                        <p data-i18n="about.exp.ais">After-school mindfulness courses for children</p>
+                    </article>
+                    <article class="exp-card">
+                        <h3><a href="https://www.shivayogacenter.nl/en/our-studio/" target="_blank" rel="noopener">Shiva Yoga Center</a></h3>
+                        <p class="exp-place">Amstelveen</p>
+                        <p data-i18n="about.exp.shiva">Fresh as a Flower, a mindfulness workshop for adults</p>
+                    </article>
+                    <article class="exp-card">
+                        <h3><a href="https://hipsy.nl/wakeupnederland" target="_blank" rel="noopener">Wake Up Amsterdam</a></h3>
+                        <p class="exp-place">Amsterdam</p>
+                        <p data-i18n="about.exp.wakeup">Mindfulness evenings for the Wake Up community</p>
+                    </article>
                 </div>
             </div>
         </section>
@@ -879,6 +968,7 @@
                     <li><a href="mailto:hello@surbhikakar.com">hello@surbhikakar.com</a></li>
                     <li><a href="https://www.linkedin.com/in/surbhi-kakar-6141b917/" target="_blank" rel="noopener">LinkedIn</a></li>
                     <li><a href="https://www.shivayogacenter.nl/en/our-studio/" target="_blank" rel="noopener">Shiva Yoga Center</a></li>
+                    <li><a href="https://zestyourlife.nl/" target="_blank" rel="noopener">Zest Your Life</a></li>
                 </ul>
             </div>
             <div class="footer-section">

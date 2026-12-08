@@ -47,6 +47,10 @@
             },
             {
                 "@type": "Organization",
+                "name": "Zest Your Life"
+            },
+            {
+                "@type": "Organization",
                 "name": "Academy for Mindful Teaching"
             },
             {
@@ -452,6 +456,73 @@
             color: var(--muted-brown);
         }
 
+        /* Places Section */
+        .places {
+            background-color: var(--warm-off-white);
+        }
+
+        .places-names {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            row-gap: 0.75rem;
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 0;
+            list-style: none;
+        }
+
+        .places-names li {
+            font-family: var(--font-serif);
+            font-size: 1.6rem;
+            color: var(--dark-brown);
+            padding: 0.1rem 1.6rem;
+            white-space: nowrap;
+        }
+
+        .places-names li + li {
+            border-left: 1px solid var(--warm-tan);
+        }
+
+        .places-names a {
+            color: inherit;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.2s ease;
+        }
+
+        .places-names a:hover,
+        .places-names a:focus-visible {
+            border-bottom-color: var(--warm-tan);
+        }
+
+        .places-more {
+            text-align: center;
+            margin-top: 1.75rem;
+        }
+
+        .places-more a {
+            color: var(--olive-green);
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+        }
+
+        @media (max-width: 640px) {
+            .places-names {
+                flex-direction: column;
+            }
+            .places-names li {
+                font-size: 1.35rem;
+                white-space: normal;
+                text-align: center;
+            }
+            .places-names li + li {
+                border-left: 0;
+            }
+        }
+
         /* Quote Section */
         .quote-section {
             background-color: var(--light-beige);
@@ -660,7 +731,7 @@
                 <div class="pillars-grid">
 
                     <article class="pillar-card is-featured">
-                        <span class="pillar-flag" data-i18n="pillars.children.flag">Enrolling now</span>
+                        <span class="pillar-flag" data-i18n="pillars.children.flag">From January</span>
                         <div class="pillar-icon">
                             <svg viewBox="0 0 24 24" aria-hidden="true">
                                 <path d="M12 21c-4.5-3-8-6-8-10a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 4-3.5 7-8 10z"/>
@@ -668,11 +739,9 @@
                         </div>
                         <h3 data-i18n="pillars.children.title">Mindfulness for Children</h3>
                         <p data-i18n="pillars.children.desc">
-                            An eight-week course for children aged 5 to 12, and a ten-week course
-                            for teens aged 12 to 18. Small groups, playful practice, and no way to
-                            get it wrong. Based on the Eline Snel method.
+                            An eight-week course and a weekly mindful yoga class for children aged 8 to 12, starting in January at Villa Randwijck. Small groups, playful practice, and no way to get it wrong. Teens 12 to 18 are open for registration.
                         </p>
-                        <a href="mindfulness-programs.html" class="pillar-link" data-i18n="pillars.children.link">See the courses &rarr;</a>
+                        <a href="mindfulness-programs.html#january" class="pillar-link" data-i18n="pillars.children.link">See the January dates →</a>
                     </article>
 
                     <article class="pillar-card">
@@ -686,15 +755,13 @@
                         </div>
                         <h3 data-i18n="pillars.yoga.title">Yoga</h3>
                         <p data-i18n="pillars.yoga.desc">
-                            Hatha and Vinyasa, taught with attention to the breath rather than
-                            the shape. The posture is a way in, not the point. For adults, at
-                            Shiva Yoga Center.
+                            Hatha and Vinyasa, taught with attention to the breath rather than the shape. The posture is a way in, not the point. For adults, at Shiva Yoga Center and Zest Your Life, and as private classes shaped around you.
                         </p>
-                        <a href="contact.html" class="pillar-link" data-i18n="pillars.yoga.link">Ask about classes &rarr;</a>
+                        <a href="contact.html" class="pillar-link" data-i18n="pillars.yoga.link">Ask about private classes →</a>
                     </article>
 
                     <article class="pillar-card is-featured">
-                        <span class="pillar-flag" data-i18n="pillars.adults.flag">Booking open</span>
+                        <span class="pillar-flag" data-i18n="pillars.adults.flag">Next: 7 February</span>
                         <div class="pillar-icon">
                             <svg viewBox="0 0 24 24" aria-hidden="true">
                                 <circle cx="12" cy="12" r="9"/>
@@ -703,14 +770,30 @@
                         </div>
                         <h3 data-i18n="pillars.adults.title">Mindfulness for Adults</h3>
                         <p data-i18n="pillars.adults.desc">
-                            A workshop for the busy mind: an unhurried afternoon to step out of
-                            the noise of the head and back into the body. Next date Saturday
-                            26 September, at Shiva Yoga Center.
+                            A workshop for the busy mind: an unhurried afternoon to step out of the noise of the head and back into the body. Next date Sunday 7 February, at Zest Your Life in Amstelveen.
                         </p>
-                        <a href="workshops.html" class="pillar-link" data-i18n="pillars.adults.link">See the workshop &rarr;</a>
+                        <a href="workshops.html" class="pillar-link" data-i18n="pillars.adults.link">See the workshop →</a>
                     </article>
 
                 </div>
+            </div>
+        </section>
+
+        <!-- Places Section -->
+        <section class="places">
+            <div class="container">
+                <div class="section-header">
+                    <h2 data-i18n="places.title">Where I Teach</h2>
+                    <p data-i18n="places.subtitle">Schools, libraries and studios in Amstelveen and Amsterdam</p>
+                </div>
+                <ul class="places-names">
+                    <li><a href="https://www.villarandwijck.nl/" target="_blank" rel="noopener">Villa Randwijck</a></li>
+                    <li><a href="https://www.oba.nl/" target="_blank" rel="noopener">OBA Buitenveldert</a></li>
+                    <li><a href="https://www.amstelland-international-school.nl/" target="_blank" rel="noopener">Amstelland International School</a></li>
+                    <li><a href="https://www.shivayogacenter.nl/en/our-studio/" target="_blank" rel="noopener">Shiva Yoga Center</a></li>
+                    <li><a href="https://zestyourlife.nl/" target="_blank" rel="noopener">Zest Your Life</a></li>
+                </ul>
+                <p class="places-more"><a href="about.html#experience" data-i18n="places.more">See the workshops and courses so far &rarr;</a></p>
             </div>
         </section>
 
@@ -729,7 +812,7 @@
             <div class="container">
                 <h2 data-i18n="cta.title">Start Your Mindfulness Journey</h2>
                 <p data-i18n="cta.text">
-                    Groups are small and fill quickly. Get in touch to hear when the next
+                    Groups are small, with no more than seven children. Get in touch to hear when the next
                     one begins, or to arrange a free introductory conversation. There is
                     no obligation.
                 </p>
@@ -757,6 +840,7 @@
                     <li><a href="mailto:hello@surbhikakar.com">hello@surbhikakar.com</a></li>
                     <li><a href="https://www.linkedin.com/in/surbhi-kakar-6141b917/" target="_blank" rel="noopener">LinkedIn</a></li>
                     <li><a href="https://www.shivayogacenter.nl/en/our-studio/" target="_blank" rel="noopener">Shiva Yoga Center</a></li>
+                    <li><a href="https://zestyourlife.nl/" target="_blank" rel="noopener">Zest Your Life</a></li>
                 </ul>
             </div>
             <div class="footer-section">
