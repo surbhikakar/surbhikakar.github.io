@@ -1,6 +1,9 @@
 // Internationalization (i18n) Support
 const translations = {
     en: {
+        "pillars.adults.video": "Watch the video →",
+        "ws.video.text": "A short film about mindfulness, slowing down and coming back to the present moment.",
+        "ws.video.title": "A Taste of the Afternoon",
         "about.exp.wakeup": "Mindfulness evenings for the Wake Up community",
         "about.exp.shiva": "Fresh as a Flower, a mindfulness workshop for adults",
         "about.exp.ais": "Mindfulness workshops for children",
@@ -490,6 +493,9 @@ const translations = {
     },
 
     nl: {
+        "pillars.adults.video": "Bekijk de video →",
+        "ws.video.text": "Een korte film over mindfulness, vertragen en terugkomen in het hier en nu.",
+        "ws.video.title": "Een voorproefje van de middag",
         "about.exp.wakeup": "Mindfulnessavonden voor de Wake Up-gemeenschap",
         "about.exp.shiva": "Fresh as a Flower, een mindfulnessworkshop voor volwassenen",
         "about.exp.ais": "Mindfulnessworkshops voor kinderen",
