@@ -304,43 +304,23 @@
             justify-content: flex-start;
         }
 
-        /* The photo is part of the page: it fills the right side and fades into the cream */
-        .hero-photo {
-            position: absolute;
-            top: 0;
-            right: 0;
-            bottom: 0;
-            width: 48%;
-            margin: 0;
+        /* The leaf photo, softly blurred, is the background of the opening; a cream veil keeps the text readable */
+        .hero {
+            background:
+                linear-gradient(to right, rgba(245, 240, 227, 0.94) 0%, rgba(245, 240, 227, 0.82) 38%, rgba(245, 240, 227, 0.25) 66%, rgba(245, 240, 227, 0.05) 100%),
+                url("img/hero-leaf.jpg") 69% 38% / cover no-repeat;
+            background-color: var(--warm-off-white);
         }
 
-        .hero-photo img {
-            display: block;
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            object-position: center 35%;
-            -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.6) 22%, #000 45%);
-            mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.6) 22%, #000 45%);
+        .hero::before {
+            display: none;
         }
 
         @media (max-width: 900px) {
             .hero {
-                flex-direction: column;
-                padding: 0 !important;
-            }
-            .hero-photo {
-                position: relative;
-                width: 100%;
-                height: 340px;
-            }
-            .hero-photo img {
-                object-position: center 30%;
-                -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);
-                mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);
-            }
-            .hero-inner {
-                padding: 0 1.5rem 3rem;
+                background:
+                    linear-gradient(rgba(245, 240, 227, 0.86), rgba(245, 240, 227, 0.86)),
+                    url("img/hero-leaf.jpg") 69% 40% / cover no-repeat;
             }
             .hero-inner .hero-content {
                 max-width: none;
@@ -797,9 +777,6 @@
     <main>
         <!-- Hero Section -->
         <section class="hero">
-            <figure class="hero-photo">
-                <img src="img/surbhi-bridge.webp" srcset="img/surbhi-bridge-480.webp 540w, img/surbhi-bridge.webp 900w" sizes="(max-width: 900px) 100vw, 50vw" alt="Surbhi Kakar smiling on a wooden bridge in an autumn park, holding a leaf" width="900" height="1000">
-            </figure>
             <div class="hero-inner">
                 <div class="hero-content">
                     <h1 data-i18n="hero.title">Surbhi Kakar</h1>
