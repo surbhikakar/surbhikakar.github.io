@@ -2,8 +2,8 @@
 const translations = {
     en: {
         "pillars.adults.video": "Watch the video →",
-        "ws.video.text": "A short film about mindfulness, slowing down and coming back to the present moment.",
-        "ws.video.title": "A Taste of the Afternoon",
+        "ws.video.text": "Press play, and slow down with me for a minute.",
+        "ws.video.title": "Take a Minute With Me",
         "about.exp.wakeup": "Mindfulness evenings for the Wake Up community",
         "about.exp.shiva": "Fresh as a Flower, a mindfulness workshop for adults",
         "about.exp.ais": "Mindfulness workshops for children",
@@ -30,8 +30,8 @@ const translations = {
         "contact.affiliations.ais.desc": "After-School Course",
         "contact.affiliations.randwijck.desc": "Children's Courses",
         "contact.affiliations.zest.desc": "Yoga Classes",
-        "ws.moments.text": "Mats laid out in a circle, flowers and candles at the centre, the sound of a singing bowl. A room prepared with care, so you can simply arrive.",
-        "ws.moments.title": "A Glimpse of the Afternoon",
+        "ws.moments.text": "Mats in a circle, flowers and candles at the centre, a singing bowl to begin. Everything is ready, so you can simply arrive.",
+        "ws.moments.title": "The Room, Prepared With Care",
         "jan.cta": "Register your interest",
         "jan.venue": "<strong>Villa Randwijck</strong>, Catharina van Clevepark 10, 1181 AT Amstelveen. Lessons are in English.",
         "jan.yoga.price": "€90 per 6 lessons, first lesson free",
@@ -494,8 +494,8 @@ const translations = {
 
     nl: {
         "pillars.adults.video": "Bekijk de video →",
-        "ws.video.text": "Een korte film over mindfulness, vertragen en terugkomen in het hier en nu.",
-        "ws.video.title": "Een voorproefje van de middag",
+        "ws.video.text": "Druk op play en vertraag een minuutje met mij.",
+        "ws.video.title": "Neem een minuutje met mij",
         "about.exp.wakeup": "Mindfulnessavonden voor de Wake Up-gemeenschap",
         "about.exp.shiva": "Fresh as a Flower, een mindfulnessworkshop voor volwassenen",
         "about.exp.ais": "Mindfulnessworkshops voor kinderen",
@@ -522,8 +522,8 @@ const translations = {
         "contact.affiliations.ais.desc": "Naschoolse cursus",
         "contact.affiliations.randwijck.desc": "Kindercursussen",
         "contact.affiliations.zest.desc": "Yogalessen",
-        "ws.moments.text": "Matten in een kring, bloemen en kaarsjes in het midden, de klank van een klankschaal. Een ruimte met zorg voorbereid, zodat jij gewoon kunt aankomen.",
-        "ws.moments.title": "Een kijkje in de middag",
+        "ws.moments.text": "Matten in een kring, bloemen en kaarsjes in het midden, een klankschaal om te beginnen. Alles staat klaar, zodat jij gewoon kunt aankomen.",
+        "ws.moments.title": "Een ruimte, met zorg voorbereid",
         "jan.cta": "Laat je interesse weten",
         "jan.venue": "<strong>Villa Randwijck</strong>, Catharina van Clevepark 10, 1181 AT Amstelveen. De lessen zijn in het Engels.",
         "jan.yoga.price": "€90 per 6 lessen, eerste les gratis",

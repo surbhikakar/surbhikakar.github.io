@@ -283,66 +283,74 @@
         }
 
         .hero-inner {
-            display: grid;
-            grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
-            gap: 3.5rem;
-            align-items: center;
-            max-width: 1100px;
             width: 100%;
-            padding: 2rem;
+            max-width: 1200px;
+            padding: 3rem 2rem;
             position: relative;
             z-index: 1;
         }
 
         .hero-inner .hero-content {
+            max-width: 500px;
             text-align: left;
             padding: 0;
-        }
-
-        .hero-inner .btn-group {
-            justify-content: flex-start;
         }
 
         .hero-inner .hero-intro {
             margin-left: 0;
         }
 
+        .hero-inner .btn-group {
+            justify-content: flex-start;
+        }
+
+        /* The photo is part of the page: it fills the right side and fades into the cream */
         .hero-photo {
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            width: 48%;
             margin: 0;
         }
 
         .hero-photo img {
             display: block;
             width: 100%;
-            max-width: 380px;
-            height: auto;
-            margin-left: auto;
-            border-radius: 180px 180px 12px 12px;
-            box-shadow: 0 18px 40px -20px rgba(72, 67, 56, 0.45);
+            height: 100%;
+            object-fit: cover;
+            object-position: center 35%;
+            -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.6) 22%, #000 45%);
+            mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.6) 22%, #000 45%);
         }
 
-        @media (max-width: 768px) {
+        @media (max-width: 900px) {
+            .hero {
+                flex-direction: column;
+                padding: 0 !important;
+            }
+            .hero-photo {
+                position: relative;
+                width: 100%;
+                height: 340px;
+            }
+            .hero-photo img {
+                object-position: center 30%;
+                -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);
+                mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);
+            }
             .hero-inner {
-                grid-template-columns: minmax(0, 1fr);
-                gap: 2rem;
-                padding: 0;
+                padding: 0 1.5rem 3rem;
             }
             .hero-inner .hero-content {
+                max-width: none;
                 text-align: center;
-                order: 2;
-            }
-            .hero-inner .btn-group {
-                justify-content: center;
             }
             .hero-inner .hero-intro {
                 margin-left: auto;
             }
-            .hero-photo {
-                order: 1;
-            }
-            .hero-photo img {
-                max-width: 260px;
-                margin: 0 auto;
+            .hero-inner .btn-group {
+                justify-content: center;
             }
         }
 
@@ -789,6 +797,9 @@
     <main>
         <!-- Hero Section -->
         <section class="hero">
+            <figure class="hero-photo">
+                <img src="img/surbhi-bridge.webp" srcset="img/surbhi-bridge-480.webp 540w, img/surbhi-bridge.webp 900w" sizes="(max-width: 900px) 100vw, 50vw" alt="Surbhi Kakar smiling on a wooden bridge in an autumn park, holding a leaf" width="900" height="1000">
+            </figure>
             <div class="hero-inner">
                 <div class="hero-content">
                     <h1 data-i18n="hero.title">Surbhi Kakar</h1>
@@ -801,9 +812,6 @@
                         <a href="about.html" class="btn btn-secondary" data-i18n="hero.cta.learn">Learn More</a>
                     </div>
                 </div>
-                <figure class="hero-photo">
-                    <img src="img/surbhi-bridge.webp" srcset="img/surbhi-bridge-480.webp 480w, img/surbhi-bridge.webp 760w" sizes="(max-width: 768px) 70vw, 380px" alt="Surbhi Kakar smiling on a wooden bridge in an autumn park, holding a leaf" width="760" height="950">
-                </figure>
             </div>
         </section>
 
@@ -951,7 +959,7 @@
         </div>
     </footer>
 
-    <script src="js/i18n.js?v=2026-12-15"></script>
+    <script src="js/i18n.js?v=2026-12-15b"></script>
     <script>
         // Mobile menu toggle
         const mobileMenuBtn = document.getElementById('mobileMenuBtn');
