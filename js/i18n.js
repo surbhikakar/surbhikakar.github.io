@@ -2,8 +2,7 @@
 const translations = {
     en: {
         "pillars.adults.video": "Watch the video →",
-        "ws.video.text": "Press play, and slow down with me for a minute.",
-        "ws.video.title": "Take a Minute With Me",
+        "ws.video.title": "Mindfulness as a Refuge",
         "about.exp.wakeup": "Mindfulness evenings for the Wake Up community",
         "about.exp.shiva": "Fresh as a Flower, a mindfulness workshop for adults",
         "about.exp.ais": "Mindfulness workshops for children",
@@ -494,8 +493,7 @@ const translations = {
 
     nl: {
         "pillars.adults.video": "Bekijk de video →",
-        "ws.video.text": "Druk op play en vertraag een minuutje met mij.",
-        "ws.video.title": "Neem een minuutje met mij",
+        "ws.video.title": "Mindfulness als toevlucht",
         "about.exp.wakeup": "Mindfulnessavonden voor de Wake Up-gemeenschap",
         "about.exp.shiva": "Fresh as a Flower, een mindfulnessworkshop voor volwassenen",
         "about.exp.ais": "Mindfulnessworkshops voor kinderen",
