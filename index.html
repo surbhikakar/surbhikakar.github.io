@@ -306,9 +306,7 @@
 
         /* The leaf photo, softly blurred, is the background of the opening; a cream veil keeps the text readable */
         .hero {
-            background:
-                linear-gradient(to right, rgba(245, 240, 227, 0.72) 0%, rgba(245, 240, 227, 0.5) 34%, rgba(245, 240, 227, 0.08) 58%, rgba(245, 240, 227, 0) 100%),
-                url("img/hero-leaf.jpg") 69% 38% / cover no-repeat;
+            background: url("img/hero-leaf.jpg") 69% 38% / cover no-repeat;
             background-color: var(--warm-off-white);
         }
 
@@ -316,11 +314,12 @@
             display: none;
         }
 
-        /* a soft cream glow around the letters keeps them readable over the trees */
-        .hero h1,
-        .hero-subtitle,
-        .hero-intro {
-            text-shadow: 0 0 14px rgba(245, 240, 227, 0.95), 0 0 28px rgba(245, 240, 227, 0.8);
+        /* the text sits on its own cream panel, so the photo can stay fully visible */
+        .hero-inner .hero-content {
+            background: rgba(245, 240, 227, 0.94);
+            padding: 2.5rem 2.75rem;
+            border-radius: 6px;
+            box-shadow: 0 18px 40px -24px rgba(40, 36, 28, 0.55);
         }
 
         .hero-intro {
@@ -328,10 +327,14 @@
         }
 
         @media (max-width: 900px) {
+            .hero-inner .hero-content {
+                padding: 2rem 1.5rem;
+            }
+        }
+
+        @media (max-width: 900px) {
             .hero {
-                background:
-                    linear-gradient(rgba(245, 240, 227, 0.68), rgba(245, 240, 227, 0.68)),
-                    url("img/hero-leaf.jpg") 69% 40% / cover no-repeat;
+                background: url("img/hero-leaf.jpg") 69% 40% / cover no-repeat;
             }
             .hero-inner .hero-content {
                 max-width: none;
