@@ -1,6 +1,7 @@
 // Internationalization (i18n) Support
 const translations = {
     en: {
+        "credit.photo": "Photo:",
         "pillars.adults.video": "Watch the video →",
         "ws.video.title": "Arriving in the Present Moment",
         "about.exp.wakeup": "Mindfulness evenings for the Wake Up community",
@@ -492,6 +493,7 @@ const translations = {
     },
 
     nl: {
+        "credit.photo": "Foto:",
         "pillars.adults.video": "Bekijk de video →",
         "ws.video.title": "Aankomen in het hier en nu",
         "about.exp.wakeup": "Mindfulnessavonden voor de Wake Up-gemeenschap",

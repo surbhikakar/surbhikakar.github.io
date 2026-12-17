@@ -316,6 +316,26 @@
             display: none;
         }
 
+        .hero-credit {
+            position: absolute;
+            right: 1rem;
+            bottom: 0.85rem;
+            z-index: 2;
+            margin: 0;
+            font-size: 0.72rem;
+            letter-spacing: 0.02em;
+            color: #fff;
+            background: rgba(30, 27, 21, 0.38);
+            padding: 0.2rem 0.6rem;
+            border-radius: 20px;
+        }
+
+        .hero-credit a {
+            color: #fff;
+            text-decoration: none;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.55);
+        }
+
         /* the cream veil sits only behind the text; the photo is clear on the right.
            Text in the darkest tones so it stays fully readable */
         .hero h1 {
@@ -792,6 +812,7 @@
     <main>
         <!-- Hero Section -->
         <section class="hero">
+            <p class="hero-credit"><span data-i18n="credit.photo">Photo:</span> <a href="https://www.instagram.com/capturethepresentphotography/" target="_blank" rel="noopener">Capture the Present Moment Photography</a></p>
             <div class="hero-inner">
                 <div class="hero-content">
                     <h1 data-i18n="hero.title">Surbhi Kakar</h1>
@@ -951,7 +972,7 @@
         </div>
     </footer>
 
-    <script src="js/i18n.js?v=2026-12-15d"></script>
+    <script src="js/i18n.js?v=2026-12-17"></script>
     <script>
         // Mobile menu toggle
         const mobileMenuBtn = document.getElementById('mobileMenuBtn');
