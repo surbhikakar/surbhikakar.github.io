@@ -52,6 +52,7 @@ const translations = {
         "jan.ages": "Ages",
         "jan.lede": "Two ways for children aged 8 to 12 to practise, at Villa Randwijck in Amstelveen. Each can be booked on its own.",
         "jan.title": "Starting in January",
+        "jan.keywords": "Kids yoga and mindfulness for children in Amstelveen · warm, small groups, lessons in English",
         "jan.tag": "Tentative dates",
         // Programs page: next course and teen registration (October 2026)
         "offer.next": "The 6–8 group starts again once enough families have registered. Let me know if your child would like a place.",
@@ -444,7 +445,7 @@ const translations = {
         "programs.practice.note": "Nothing has to be achieved here. Noticing that the mind wandered <em>is</em> the practice.",
         "pillars.children.flag": "From January",
         "pillars.children.title": "Mindfulness for Children",
-        "pillars.children.desc": "An eight-week course and a weekly mindful yoga class for children aged 8 to 12, starting in January at Villa Randwijck. Small groups, playful practice, and no way to get it wrong. Teens 12 to 18 are open for registration.",
+        "pillars.children.desc": "An eight-week course and a weekly kids yoga class, gentle and playful, for children aged 8 to 12, starting in January at Villa Randwijck. Small groups, playful practice, and no way to get it wrong. Teens 12 to 18 are open for registration.",
         "pillars.children.link": "See the January dates →",
         "pillars.yoga.link": "Ask about private classes →",
         "pillars.adults.title": "Mindfulness for Adults",
@@ -544,6 +545,7 @@ const translations = {
         "jan.ages": "Leeftijd",
         "jan.lede": "Twee manieren om te oefenen voor kinderen van 8 tot 12 jaar, in Villa Randwijck in Amstelveen. Beide zijn los te boeken.",
         "jan.title": "Vanaf januari",
+        "jan.keywords": "Kinderyoga en mindfulness voor kinderen in Amstelveen · warme, kleine groepen, lessen in het Engels",
         "jan.tag": "Voorlopige data",
         // Programmapagina: volgende cursus en tieners (oktober 2026)
         "offer.next": "De groep van 6–8 jaar start weer zodra er genoeg aanmeldingen zijn. Laat het me weten als je kind graag meedoet.",
@@ -936,7 +938,7 @@ const translations = {
         "programs.practice.note": "Er hoeft niets bereikt te worden. Opmerken dat je aandacht afdwaalde <em>is</em> de oefening.",
         "pillars.children.flag": "Vanaf januari",
         "pillars.children.title": "Mindfulness voor kinderen",
-        "pillars.children.desc": "Een cursus van acht lessen en een wekelijkse mindful yogales voor kinderen van 8 tot 12 jaar, vanaf januari in Villa Randwijck. Kleine groepen, speels oefenen, en je kunt het niet fout doen. Voor tieners van 12 tot 18 jaar is de inschrijving open.",
+        "pillars.children.desc": "Een cursus van acht lessen en een wekelijkse kinderyogales, rustig en speels, voor kinderen van 8 tot 12 jaar, vanaf januari in Villa Randwijck. Kleine groepen, speels oefenen, en je kunt het niet fout doen. Voor tieners van 12 tot 18 jaar is de inschrijving open.",
         "pillars.children.link": "Bekijk de data in januari →",
         "pillars.yoga.link": "Vraag naar privélessen →",
         "pillars.adults.title": "Mindfulness voor volwassenen",
